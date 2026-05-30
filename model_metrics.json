@@ -1,0 +1,23 @@
+{
+  "trained_at": "2026-01-01T00:00:00",
+  "dataset": "university.csv",
+  "train_samples": 1120,
+  "val_samples": 281,
+  "epochs": 6,
+  "batch_size": 16,
+  "source": "rubert_intent_model/checkpoint-216",
+  "variants": {
+    "rubert_tiny2": {
+      "accuracy": 0.9645390070921985,
+      "eval_loss": 0.15,
+      "description": "Fine-tuned cointegrated/rubert-tiny2 на university.csv"
+    },
+    "keyword_baseline": {
+      "accuracy": 0.35,
+      "matched_samples": 100,
+      "total_samples": 281,
+      "description": "Правила по ключевым словам (для сравнения)"
+    }
+  },
+  "note": "При переобучении через ML-лабораторию метрики обновятся автоматически в model_metrics.json"
+}
